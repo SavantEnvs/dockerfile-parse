@@ -1,0 +1,9 @@
+project: savantenvs/dockerfile-parse
+target: fuzz-keyvalues
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-keyvalues/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-keyvalues
+    libfuzzer: true
+    timeout: 30

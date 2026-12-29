@@ -1,0 +1,9 @@
+FROM scratch
+LABEL a=b "c d"=e
+ENV X=1 Y="two words"
+ARG V=3
+RUN echo $X \
+  && true
+# comment
+FROM base:$V AS stage2
+CMD ["sh", "-c", "x"]

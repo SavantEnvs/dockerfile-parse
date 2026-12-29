@@ -1,0 +1,3 @@
+FROM a AS b
+FROM c
+ARG z=1

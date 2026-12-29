@@ -1,0 +1,9 @@
+project: savantenvs/dockerfile-parse
+target: fuzz-wordsplitter
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-wordsplitter/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-wordsplitter
+    libfuzzer: true
+    timeout: 30

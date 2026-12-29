@@ -1,0 +1,5 @@
+ARG B=ubuntu
+FROM ${B}:latest
+ENV A B C
+LABEL x y
+ADD a b
